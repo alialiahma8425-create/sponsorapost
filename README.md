@@ -1,6 +1,6 @@
 # SponsorAPost
 
-![SponsorAPost](cover.png)
+![SponsorAPost](cover.png.png)
 
 SponsorAPost is a marketplace that connects advertisers with creators across multiple social media platforms.
 
